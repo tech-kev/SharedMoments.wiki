@@ -4,7 +4,7 @@
 
 Go to the settings and scroll down to the "Import and Export" section.
 
-<img src="https://github.com/tech-kev/test/blob/main/import_export.png" width="30%">
+<img src="https://raw.githubusercontent.com/tech-kev/SharedMoments/main/screenshots/import_export.png" width="30%">
 <br>
 <br>
 
