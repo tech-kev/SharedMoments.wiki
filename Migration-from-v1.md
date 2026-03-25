@@ -19,6 +19,7 @@ services:
     volumes:
       - sm-database:/app/app/database
       - sm-uploads:/app/app/uploads
+      - /etc/localtime:/etc/localtime:ro
       - /path/to/v1/uploads:/v1-uploads:ro
       - sm-migration-data:/app/app/migration_data
     environment:
@@ -171,6 +172,7 @@ services:
     volumes:
       - sm-database:/app/app/database
       - sm-uploads:/app/app/uploads
+      - /etc/localtime:/etc/localtime:ro
     environment:
       - SECRET_KEY=your-secret-key
 
