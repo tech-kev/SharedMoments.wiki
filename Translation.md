@@ -42,6 +42,68 @@ Use the focus mode to translate  entries at a time, making it easier to work thr
 
 ---
 
+## Special Strings with Variables
+
+Some strings contain **placeholders** in curly braces (e.g. `{name}`) that get replaced with real values at runtime. These must be kept exactly as-is — only the surrounding text should be translated. The order of variables can be changed to fit the grammar of your language.
+
+---
+
+### Banner Texts
+
+These strings are displayed in the banner on the home screen.
+
+| String | Available variables |
+|---|---|
+| `banner_text_anniversary` | `{relationship_status}`, `{years_count}`, `{months_count}`, `{days_count}`, `{diffInMonthsTotal}`, `{diffInWeeksTotal}`, `{diffInDays}` |
+| `banner_text_engaged` | same as above + `{anniversary_date}` |
+| `banner_text_wedding` | `{relationship_status}`, `{years_count}`, `{months_count}`, `{days_count}`, `{diffInMonthsTotal}`, `{diffInWeeksTotal}`, `{diffInDays}` |
+| `banner_text_family` | `{years_count}`, `{months_count}`, `{days_count}`, `{diffInMonthsTotal}`, `{diffInWeeksTotal}`, `{diffInDays}` |
+| `banner_text_friends` | `{years_count}`, `{months_count}`, `{days_count}`, `{diffInMonthsTotal}`, `{diffInWeeksTotal}`, `{diffInDays}` |
+
+#### Banner variable reference
+
+| Variable | Description | Example |
+|---|---|---|
+| `{relationship_status}` | The relationship status label | together, married, engaged |
+| `{years_count}` | Full years as a phrase | 3 years |
+| `{months_count}` | Remaining months as a phrase | 2 months |
+| `{days_count}` | Remaining days as a phrase | 14 days |
+| `{diffInMonthsTotal}` | Total months (number only) | 38 |
+| `{diffInWeeksTotal}` | Total weeks (number only) | 167 |
+| `{diffInDays}` | Total days (number only) | 1169 |
+| `{anniversary_date}` | The anniversary date (formatted) | 01.06.2022 |
+
+**Example:**
+
+English source:
+```
+We have been {relationship_status} for {years_count}, {months_count}, and {days_count}.
+```
+German translation:
+```
+Wir sind seit {years_count}, {months_count} und {days_count} {relationship_status}.
+```
+
+---
+
+### Reminder & Notification Strings
+
+These strings are used in reminder notifications and the reminder list.
+
+| String | Available variables | Description |
+|---|---|---|
+| `Birthday of {name}` | `{name}` | Name of the person whose birthday it is |
+| `{n}-Year Milestone` | `{n}` | Number of years for the milestone |
+| `{n}-Day Milestone` | `{n}` | Number of days for the milestone |
+| `Countdown: {title}` | `{title}` | Title of the countdown |
+| `Countdown "{title}" reached!` | `{title}` | Title of the countdown that was reached |
+| `Today is {title}!` | `{title}` | Title of the reminder |
+| `{title} in 1 day` | `{title}` | Title of the reminder |
+| `{title} in {days} days` | `{title}`, `{days}` | Title and number of days until the reminder |
+| `{title} is on {date}` | `{title}`, `{date}` | Title and date of the reminder |
+
+---
+
 ## After You're Done
 
 Once you've finished translating, you can test your work and contribute it back to the project:
